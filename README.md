@@ -13,7 +13,7 @@ The dashboard is designed to support healthcare data exploration by presenting k
 
 ## 2. Dataset Overview
 
-The project uses a structured patient health dataset named **Smoking_Health_Analysis**.
+The project uses a structured patient health dataset of 10,000 records named **Smoking_Health_Analysis** between time period 2021 to 2026.
 
 **Dataset Fields:**
 
@@ -101,10 +101,10 @@ The dashboard includes four KPI cards to provide an overview of the patient data
 
 | KPI | Result | Formula / Calculation |
 |---|---|---|
-| Total Patients | Dynamic | Distinct count of `Patient_ID` |
-| Current Smokers | Dynamic | Distinct count of patients filtered by `Smoking_Status = "Current Smoker"` |
-| Recorded Organ Cases | Dynamic | Count of patients with a recorded diagnosed organ category |
-| Recorded Health Conditions | Dynamic | Count of patients with a recorded health condition |
+| Total Patients | 10,000 (Dynamic) | Distinct count of `Patient_ID` |
+| Current Smokers | 3,015 (Dynamic) | Distinct count of patients filtered by `Smoking_Status = "Current Smoker"` |
+| Recorded Organ Cases | 7,227 (Dynamic) | Count of patients with a recorded diagnosed organ category |
+| Recorded Health Conditions | 5,772 (Dynamic) | Count of patients with a recorded health condition |
 
 **Note:** KPI values are calculated dynamically in Power BI and respond to the selected slicers. The dashboard focuses on patient and health-condition metrics rather than financial or sales KPIs.
 
@@ -148,7 +148,7 @@ The dashboard contains six interactive slicers:
 4. Observe how the KPI cards, charts, and matrix update according to the selected filters.
 5. Use the clear-selection option in the slicers to restore the overall dashboard view.
 
-## 10. Key Findings
+## 10. Key Insights
 
 The dashboard provides the following analytical insights:
 
@@ -196,4 +196,4 @@ The final dashboard brings these different analytical perspectives together in a
 ## Project Files
 - **![Smoking & Health Analysis Dashboard.pbix](dashboard/Smoking%20%26%20Health%20Analysis%20Dashboard.pbix)** – Power BI project file containing the interactive dashboard and data model.
 - **![CSV Dataset](data/Smoking_Health_Analysis.csv)** – Source dataset used for the analysis.
-- **![Dashboard Screenshot](screenshots/Smoking%20Dashboard.png)** – Static preview of the completed dashboard.
+- **![Dashboard pdf](screenshots/Smoking%20%26%20Health%20Analysis%20Dashboard.pdf)** – Static preview of the completed dashboard.
