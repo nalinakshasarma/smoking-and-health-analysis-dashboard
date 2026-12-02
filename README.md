@@ -2,6 +2,7 @@
 
 ## Author
 **Nalinaksha Sarma**
+
 Data Analyst | Excel | SQL | Python | Power BI
 
 ## 1. Project Overview
